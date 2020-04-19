@@ -1,3 +1,3 @@
 # Demo
-## Store changes between two commits in a tar.gz file
- 
+* Save changes between two git commits into a tar.gz file
+[[/images/demo_gen_gzip.gif]]
